@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyber Tech | Магазин майбутнього</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">CYBER <span>TECH</span></div>
+        
+        <div class="search-bar">
+            <input type="text" id="mainSearch" placeholder="Пошук комплектуючих...">
+            <button id="searchBtn">Знайти</button>
+        </div>
+
+        <div class="nav-icons">
+            <button id="authBtn">Профіль</button>
+            <div id="cartBtn">Кошик (0)</div>
+        </div>
+    </header>
+
+    <main>
+        <section id="promo-carousel" class="section-padding">
+            <div class="carousel-container">
+                <button id="prevBtn" class="caro-btn">❮</button>
+                <div id="carousel-content">
+                    <h2 id="promo-title">RTX 5090 вже у продажу!</h2>
+                    <p id="promo-text">Неймовірна потужність для твоїх ігор.</p>
+                    <button class="btn-main" style="width: auto; padding: 10px 30px;">Купити зараз</button>
+                </div>
+                <button id="nextBtn" class="caro-btn">❯</button>
+            </div>
+        </section>
+
+        <section class="section-padding">
+            <h2>Каталог товарів</h2>
+            
+            <div class="controls">
+                <div class="sorting-controls">
+                    <select id="sortPrice">
+                        <option value="default">Сортування</option>
+                        <option value="low">Від дешевих</option>
+                        <option value="high">Від дорогих</option>
+                    </select>
+                </div>
+
+                <div class="filter-panel">
+                    <button onclick="show('все')">Все</button>
+                    <button onclick="show('периферія')">Периферія</button>
+                    <button onclick="show('залізо')">Комплектуючі</button>
+                    <button onclick="show('монітори')">Монітори</button>
+                </div>
+            </div>
+
+            <div id="product-grid" class="product-grid"></div>
+        </section>
+
+        <section class="section-padding">
+            <h2>Ідеї для робочого місця</h2>
+            <div id="gallery-grid" class="gallery-grid"></div>
+            <button id="load-more-btn">Показати ще</button>
+        </section>
+    </main>
+
+    <div id="cart-modal" class="modal hidden">
+        <div class="modal-content">
+            <span class="close-modal" id="close-cart">&times;</span>
+            <h2>Ваш кошик</h2>
+            <div id="cart-items-list"><p>Поки що порожньо 🔌</p></div>
+            <button class="btn-main">Оформити замовлення</button>
+        </div>
+    </div>
+
+    <div id="reklama" class="promo-overlay hidden">
+        <div class="promo-content">
+            <h2>🔥 ГАРЯЧА ПРОПОЗИЦІЯ!</h2>
+            <p>Знижка -20% на всі клавіатури Razer!</p>
+            <p>Зачекайте <span id="sek">5</span> сек...</p>
+            <button id="btn-close" class="btn-promo-close" disabled>Закрити</button>
+        </div>
+    </div>
+
+    <button id="vhoru">↑</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
